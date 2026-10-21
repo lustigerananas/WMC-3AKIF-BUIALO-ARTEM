@@ -1,0 +1,30 @@
+p {
+    color: #ff0000;
+    background-color: black;
+}
+
+body {
+    background-color: #ff0000;
+}
+
+p {
+  opacity: 0;
+  transform: translateY(16px);
+  animation: fade-in-up 400ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes fade-in-up {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+}
+
